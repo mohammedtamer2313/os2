@@ -9,7 +9,12 @@ jobs:
     runs-on: ubuntu-latest 
 
     steps:
-      - name: "printing files"
+      - name: "printing files before"
+        run: ls
+
+      - users: actions/checkout@v3  
+
+      - name: "printing files after"
         run: ls
       
 
