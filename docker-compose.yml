@@ -1,0 +1,6 @@
+services:
+  frontend:
+    image: mtamer21/mini-werehouse:1.0
+    ports:
+      - "8080:80"
+    restart: unless-stopped
